@@ -1,16 +1,109 @@
-## Hi there 👋
+# Olá, eu sou o Matheus 👋
 
-<!--
-**XvKmaxXv/XvKmaxXv** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+QA Analyst com mais de 7 anos em testes de software. Construí minha base em testes manuais (cenários, casos de teste, regressão e validação de releases) e, desde 2025, venho me dedicando à **automação de testes**: E2E e API com Playwright, rodando em pipelines de CI/CD.
 
-Here are some ideas to get you started:
+É nessa área que quero crescer, e este GitHub é onde pratico e mostro essa evolução.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Stack
+
+**Automação**
+
+![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white)
+![Cypress](https://img.shields.io/badge/Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white)
+![Robot Framework](https://img.shields.io/badge/Robot_Framework-000000?style=for-the-badge&logo=robotframework&logoColor=white)
+
+**Linguagens**
+
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+
+**Banco de dados**
+
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebird](https://img.shields.io/badge/Firebird-F40F02?style=for-the-badge&logo=firebird&logoColor=white)
+
+**CI/CD e versionamento**
+
+![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+## 🔍 O que eu faço
+
+**Automação de testes**
+- Testes E2E com Playwright em Chromium, Firefox e WebKit, usando Page Object Model
+- Testes de API com cenários positivos, negativos e de regras de negócio
+- Regressão automatizada integrada ao GitLab CI, com relatórios, screenshots e vídeos das falhas
+- Investigação e estabilização de flaky tests
+- Scripts em Python para apoiar o dia a dia de QA
+- Noções de automação desktop (Pywinauto, PyAutoGUI) e mobile Android (UiAutomator)
+
+**Base em testes manuais**
+- Elaboração de cenários, casos e planos de teste
+- Testes funcionais, exploratórios e de regressão
+- Investigação e reprodução de bugs junto ao time de desenvolvimento
+- Validação de releases e hotfixes antes da publicação em produção
+- Validação de dados com SQL
+
+## 🧭 Trajetória
+
+| Período | Função | Destaque |
+| --- | --- | --- |
+| 2025 – hoje | QA com foco em automação | Playwright (E2E e API) e CI/CD |
+| 2019 – 2024 | Técnico de Testes | Testes manuais, regressão e validação de releases |
+| 2016 – 2019 | Suporte ao cliente | Análise de falhas e ponte entre cliente e desenvolvimento |
+| 2014 – 2016 | Estágio em desenvolvimento | Melhorias e correções em sistema |
+
+🎓 Bacharel em Sistemas de Informação (Uniasselvi)
+
+## 📚 Estudos recentes
+
+- Playwright Além da Interface (Udemy, 2026)
+- Playwright Zombie Edition (Udemy, 2026)
+- Como Dominar a Qualidade do Software do Início ao Fim (Udemy, 2026)
+- Curso Python Web (Danki Code, 2024)
+- Testes Automáticos + Curso Completo de Teste de Software (Udemy, 2024)
+
+## 🎮 Projeto autoral
+
+<a href="https://github.com/XvKmaxXv/GameBug">
+  <img src="assets/gamebug-banner.png" alt="GameBug: ambiente controlado para treinar QA" width="100%">
+</a>
+
+<p>
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js">
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
+  <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger">
+  <img src="https://img.shields.io/github/license/XvKmaxXv/GameBug?style=flat-square" alt="Licença">
+  <img src="https://img.shields.io/github/last-commit/XvKmaxXv/GameBug?style=flat-square&label=último%20commit" alt="Último commit">
+</p>
+
+Um site de jogos fictício, com loja, aluguel e assinatura, criado como **ambiente controlado para treinar QA**: testes manuais, automação web e testes de API, com a ferramenta de sua preferência. Tem Swagger, usuários de teste e sobe localmente com Docker.
+
+> Eu defini a ideia, as regras de negócio e os cenários de treino; a aplicação foi construída com apoio de IA (Claude Code).
+
+<a href="https://github.com/XvKmaxXv/GameBug">
+  <img src="https://img.shields.io/badge/Ver_projeto_→-2EAD33?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto">
+</a>
+
+## 📂 Projetos de estudo
+
+Projetos que desenvolvi durante cursos de automação. A aplicação testada e a base vêm dos cursos; aqui pratico e evoluo as automações.
+
+| Projeto | O que pratiquei | Stack |
+| --- | --- | --- |
+| [shortbeyond-playwright](https://github.com/XvKmaxXv/shortbeyond-playwright) | Testes de API e performance | Playwright |
+| [bikeboard-cypress](https://github.com/XvKmaxXv/bikeboard-cypress) | Testes E2E com CI no GitHub Actions | Cypress |
+| [bikeboard-robot](https://github.com/XvKmaxXv/bikeboard-robot) | A mesma aplicação automatizada com Robot | Robot Framework |
+
+## 🌎 Idiomas
+
+Português (nativo) · Inglês (intermediário, leitura técnica fluente)
+
+## 📫 Contato
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus-peyerl)
