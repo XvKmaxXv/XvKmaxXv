@@ -87,7 +87,7 @@ Um site de jogos fictício, com loja, aluguel e assinatura, criado como **ambien
 > Eu defini a ideia, as regras de negócio e os cenários de treino; a aplicação foi construída com apoio de IA (Claude Code).
 
 <a href="https://github.com/XvKmaxXv/GameBug">
-  <img src="https://img.shields.io/badge/Ver_projeto_→-2EAD33?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto">
+  <img src="https://img.shields.io/badge/Ver_projeto_→-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto">
 </a>
 
 ## 📂 Projetos de estudo
