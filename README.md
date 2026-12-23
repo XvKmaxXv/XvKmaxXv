@@ -1,6 +1,6 @@
 # Olá, eu sou o Matheus 👋
 
-QA Analyst com mais de 7 anos em testes de software. Construí minha base em testes manuais (cenários, casos de teste, regressão e validação de releases) e, desde 2025, venho me dedicando à **automação de testes**: E2E e API com Playwright, rodando em pipelines de CI/CD.
+Técnico de Testes com mais de 7 anos em testes de software. Construí minha base em testes manuais (cenários, casos de teste, regressão e validação de releases) e, desde 2025, venho focando em **automação de testes e testes web**: E2E e API com Playwright, rodando em pipelines de CI/CD.
 
 É nessa área que quero crescer, e este GitHub é onde pratico e mostro essa evolução.
 
@@ -51,8 +51,7 @@ QA Analyst com mais de 7 anos em testes de software. Construí minha base em tes
 
 | Período | Função | Destaque |
 | --- | --- | --- |
-| 2025 – hoje | QA com foco em automação | Playwright (E2E e API) e CI/CD |
-| 2019 – 2024 | Técnico de Testes | Testes manuais, regressão e validação de releases |
+| 2019 – hoje | Técnico de Testes | Testes manuais, regressão e validação de releases; desde 2025, foco em automação e testes web (Playwright E2E e API, CI/CD) |
 | 2016 – 2019 | Suporte ao cliente | Análise de falhas e ponte entre cliente e desenvolvimento |
 | 2014 – 2016 | Estágio em desenvolvimento | Melhorias e correções em sistema |
 
@@ -60,6 +59,7 @@ QA Analyst com mais de 7 anos em testes de software. Construí minha base em tes
 
 ## 📚 Estudos recentes
 
+- One Click Testing (Udemy, 2026)
 - Playwright Além da Interface (Udemy, 2026)
 - Playwright Zombie Edition (Udemy, 2026)
 - Como Dominar a Qualidade do Software do Início ao Fim (Udemy, 2026)
@@ -97,8 +97,7 @@ Projetos que desenvolvi durante cursos de automação. A aplicação testada e a
 | Projeto | O que pratiquei | Stack |
 | --- | --- | --- |
 | [shortbeyond-playwright](https://github.com/XvKmaxXv/shortbeyond-playwright) | Testes de API e performance | Playwright |
-| [bikeboard-cypress](https://github.com/XvKmaxXv/bikeboard-cypress) | Testes E2E com CI no GitHub Actions | Cypress |
-| [bikeboard-robot](https://github.com/XvKmaxXv/bikeboard-robot) | A mesma aplicação automatizada com Robot | Robot Framework |
+| **BikeBoard** · [Playwright](https://github.com/XvKmaxXv/bikeboard-playwright) · [Cypress](https://github.com/XvKmaxXv/bikeboard-cypress) · [Robot](https://github.com/XvKmaxXv/bikeboard-robot) | A mesma aplicação automatizada com três ferramentas e comparada entre elas: 23 testes E2E em cada uma, 17 autorais, com mock da API e CI no GitHub Actions | Playwright · Cypress · Robot Framework |
 
 ## 🌎 Idiomas
 
