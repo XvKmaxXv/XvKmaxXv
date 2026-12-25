@@ -97,6 +97,7 @@ Projetos que desenvolvi durante cursos de automação. A aplicação testada e a
 | Projeto | O que pratiquei | Stack |
 | --- | --- | --- |
 | [shortbeyond-playwright](https://github.com/XvKmaxXv/shortbeyond-playwright) | Testes de API e performance | Playwright |
+| [zombieplus-playwright](https://github.com/XvKmaxXv/zombieplus-playwright) | Testes E2E com API e banco reais: 38 testes, 16 autorais, massa criada via API e limpa no PostgreSQL, e CI subindo banco, API e front | Playwright · PostgreSQL |
 | **BikeBoard** · [Playwright](https://github.com/XvKmaxXv/bikeboard-playwright) · [Cypress](https://github.com/XvKmaxXv/bikeboard-cypress) · [Robot](https://github.com/XvKmaxXv/bikeboard-robot) | A mesma aplicação automatizada com três ferramentas e comparada entre elas: 23 testes E2E em cada uma, 17 autorais, com mock da API e CI no GitHub Actions | Playwright · Cypress · Robot Framework |
 
 ## 🌎 Idiomas
