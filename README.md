@@ -68,7 +68,7 @@ Técnico de Testes com mais de 7 anos em testes de software. Construí minha bas
 
 ## 🎮 Projeto autoral
 
-<a href="https://github.com/XvKmaxXv/GameBug">
+<a href="https://github.com/matheus-peyerl/GameBug">
   <img src="assets/gamebug-banner.png" alt="GameBug: ambiente controlado para treinar QA" width="100%">
 </a>
 
@@ -78,15 +78,15 @@ Técnico de Testes com mais de 7 anos em testes de software. Construí minha bas
   <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL">
   <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker">
   <img src="https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="Swagger">
-  <img src="https://img.shields.io/github/license/XvKmaxXv/GameBug?style=flat-square" alt="Licença">
-  <img src="https://img.shields.io/github/last-commit/XvKmaxXv/GameBug?style=flat-square&label=último%20commit" alt="Último commit">
+  <img src="https://img.shields.io/github/license/matheus-peyerl/GameBug?style=flat-square" alt="Licença">
+  <img src="https://img.shields.io/github/last-commit/matheus-peyerl/GameBug?style=flat-square&label=último%20commit" alt="Último commit">
 </p>
 
 Um site de jogos fictício, com loja, aluguel e assinatura, criado como **ambiente controlado para treinar QA**: testes manuais, automação web e testes de API, com a ferramenta de sua preferência. Tem Swagger, usuários de teste e sobe localmente com Docker.
 
 > Eu defini a ideia, as regras de negócio e os cenários de treino; a aplicação foi construída com apoio de IA (Claude Code).
 
-<a href="https://github.com/XvKmaxXv/GameBug">
+<a href="https://github.com/matheus-peyerl/GameBug">
   <img src="https://img.shields.io/badge/Ver_projeto_→-7C3AED?style=for-the-badge&logo=github&logoColor=white" alt="Ver projeto">
 </a>
 
@@ -96,9 +96,9 @@ Projetos que desenvolvi durante cursos de automação. A aplicação testada e a
 
 | Projeto | O que pratiquei | Stack |
 | --- | --- | --- |
-| [shortbeyond-playwright](https://github.com/XvKmaxXv/shortbeyond-playwright) | 32 testes de API com cenários negativos e de autorização, conferidos contra o Swagger, testes de carga e de pico, e CI no GitHub Actions | Playwright · Artillery |
-| [zombieplus-playwright](https://github.com/XvKmaxXv/zombieplus-playwright) | Testes E2E com API e banco reais: 38 testes, 16 autorais, massa criada via API e limpa no PostgreSQL, e CI subindo banco, API e front | Playwright · PostgreSQL |
-| **BikeBoard** · [Playwright](https://github.com/XvKmaxXv/bikeboard-playwright) · [Cypress](https://github.com/XvKmaxXv/bikeboard-cypress) · [Robot](https://github.com/XvKmaxXv/bikeboard-robot) | A mesma aplicação automatizada com três ferramentas e comparada entre elas: 23 testes E2E em cada uma, 17 autorais, com mock da API e CI no GitHub Actions | Playwright · Cypress · Robot Framework |
+| [shortbeyond-playwright](https://github.com/matheus-peyerl/shortbeyond-playwright) | 32 testes de API com cenários negativos e de autorização, conferidos contra o Swagger, testes de carga e de pico, e CI no GitHub Actions | Playwright · Artillery |
+| [zombieplus-playwright](https://github.com/matheus-peyerl/zombieplus-playwright) | Testes E2E com API e banco reais: 38 testes, 16 autorais, massa criada via API e limpa no PostgreSQL, e CI subindo banco, API e front | Playwright · PostgreSQL |
+| **BikeBoard** · [Playwright](https://github.com/matheus-peyerl/bikeboard-playwright) · [Cypress](https://github.com/matheus-peyerl/bikeboard-cypress) · [Robot](https://github.com/matheus-peyerl/bikeboard-robot) | A mesma aplicação automatizada com três ferramentas e comparada entre elas: 23 testes E2E em cada uma, 17 autorais, com mock da API e CI no GitHub Actions | Playwright · Cypress · Robot Framework |
 
 ## 🌎 Idiomas
 
